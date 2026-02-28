@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Observer/Observer.csproj" />
+  <Project Path="Strategy/Strategy.csproj" />
+</Solution>
